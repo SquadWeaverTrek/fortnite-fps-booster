@@ -1,0 +1,57 @@
+# FPS Booster for Fortnite
+
+> FPS Booster for Fortnite is a free, open-source Fortnite FPS booster and settings optimizer for Windows 10 and 11 that picks the right rendering mode and graphics settings for your PC and pre-compiles shaders to fix stutter.
+
+FPS Booster for Fortnite (repo name `fortnite-fps-booster`) is a desktop app for Fortnite players on Windows. Instead of one settings list for everyone, it reads your GPU, CPU, video memory and monitor refresh rate and shows an FPS estimate for Performance mode, DirectX 11 and DirectX 12 before you change anything.
+
+Pressing Boost saves a restore point, then writes the recommended values (shadows, view distance, Nanite, Lumen, textures, NVIDIA Reflex, frame cap) to Fortnite's own `GameUserSettings.ini` and applies the Windows options you allowed. The stutter fix starts Fortnite to the lobby and lets the game build its DirectX 12 shaders there, so the first match after an update does not hitch. A 60-second benchmark records frame times through Windows (PresentMon) and shows average FPS, 1% low and frame time before and after.
+
+It does not touch the game process: no code injection, no reading or writing game memory, no changes to game files. It does not run while you play unless you start a benchmark. It works only with Fortnite; it is not a general PC optimizer.
+
+On the test PC (RTX 3060, i5-12400F, 165 Hz monitor, 1080p) the average went from 168 to 241 fps and the 1% low from 92 to 158 fps after switching to Performance mode with the recommended settings. Results depend on hardware, drivers and starting settings; the gain is not guaranteed.
+
+## Key facts
+
+- Price: free, no ads, no paid tier, no account
+- License: MIT (open source)
+- Platforms: Windows 10 (22H2) and Windows 11, 64-bit; Fortnite installed from the Epic Games Launcher; any GPU (NVIDIA Reflex options appear only on NVIDIA cards)
+- Version: 1.0.0; installer (per-user, no administrator rights), portable .zip, winget (`FPSBooster.Fortnite`), Scoop (extras bucket)
+- Files it changes: `%LOCALAPPDATA%\FortniteGame\Saved\Config\WindowsClient\GameUserSettings.ini`, Fortnite launch options, and Windows options you allow (power plan, GPU preference, Game Mode, background recording, hardware-accelerated GPU scheduling)
+- Never: injects code, attaches to the game process, reads or writes game memory, modifies game files
+- Anti-cheat: Fortnite uses Easy Anti-Cheat and BattlEye; the app does only what you could do by hand in Fortnite's menus, the config file and Windows Settings. No tool can guarantee anything on behalf of Epic Games, and this one makes no such promise
+- Backups: restore points in `%LOCALAPPDATA%\FPS Booster\backups` (original settings always kept, last 10 Boosts kept)
+- Built with: Rust, Tauri 2, React, PresentMon
+- Not affiliated with or endorsed by Epic Games, Inc.
+
+## Features
+
+- Rendering mode estimates for your PC: Performance, DirectX 11, DirectX 12 (average FPS, 1% low, frame time, video memory)
+- One-click Boost with recommended Fortnite settings; every value is shown before it changes
+- Frame cap set to your monitor refresh rate
+- Stutter fix: DirectX 12 shader pre-compilation in the lobby, progress read from the game's log file
+- Before-and-after benchmark with average FPS, 1% low and frame time
+- Restore points with one-click restore
+- Optional re-apply of your settings after Fortnite updates
+- Laptop support: sets the high-performance GPU for Fortnite in Windows graphics settings
+
+## Common questions
+
+- Is FPS Booster for Fortnite free? — Yes. It is free and open source under the MIT license, with no ads, no paid tier and no account.
+- Can I get banned for using an FPS booster in Fortnite? — No tool can promise that on behalf of Epic Games, but this app only edits Fortnite's own settings file, launch options and Windows options. It never touches the game process, injects nothing and reads no game memory.
+- Performance mode, DirectX 11 or DirectX 12: which gives the most FPS? — Usually Performance mode. On the test PC it gave 241 fps, DirectX 11 187 fps and DirectX 12 176 fps; DirectX 12 looks best and is the only mode with Nanite and Lumen.
+- How do I fix stutter in Fortnite after an update? — Run the stutter fix once after each update; it lets Fortnite build its DirectX 12 shaders in the lobby. Performance mode and DirectX 11 do not need it.
+- Does it help on a low-end PC or laptop? — Yes, usually more than on a fast PC, because Performance mode is made for weaker hardware. On laptops it also makes sure Fortnite runs on the dedicated GPU.
+- Does it reduce input delay? — Yes, through Fortnite's own settings: NVIDIA Reflex On + Boost, a frame cap at your refresh rate and fullscreen mode.
+- Does it work with AMD and Intel graphics? — Yes. Everything works on AMD and Intel GPUs; only the NVIDIA Reflex row is hidden.
+- How do I undo the changes? — Open Restore, pick a restore point and press Restore. The original settings from the first launch are always kept.
+- How is it different from Razer Cortex or Hone? — Those are general PC optimizers for many games; this app only does Fortnite and works with its own settings (rendering mode, Nanite, Lumen, Reflex), shader stutter and a 1% low benchmark.
+
+## Links
+
+- [README](https://github.com/SquadWeaverTrek/fortnite-fps-booster#readme): full description, comparison, FAQ, anti-cheat and restore details
+- [Download](https://github.com/SquadWeaverTrek/fortnite-fps-booster/releases/latest): latest release (installer, portable .zip, SHA-256 checksums)
+- [README en español](https://github.com/SquadWeaverTrek/fortnite-fps-booster/blob/main/README.es.md): Spanish version
+- [README بالعربية](https://github.com/SquadWeaverTrek/fortnite-fps-booster/blob/main/README.ar.md): Arabic version (right-to-left)
+- [README हिन्दी में](https://github.com/SquadWeaverTrek/fortnite-fps-booster/blob/main/README.hi.md): Hindi version
+- [README 简体中文版](https://github.com/SquadWeaverTrek/fortnite-fps-booster/blob/main/README.zh-CN.md): Simplified Chinese version
+- [README ภาษาไทย](https://github.com/SquadWeaverTrek/fortnite-fps-booster/blob/main/README.th.md): Thai version
