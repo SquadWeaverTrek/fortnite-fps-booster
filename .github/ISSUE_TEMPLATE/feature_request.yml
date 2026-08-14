@@ -1,0 +1,29 @@
+name: Feature request
+description: Suggest an idea for FPS Booster for Fortnite
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "After every patch I have to..."
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+  - type: dropdown
+    id: pc
+    attributes:
+      label: Your PC
+      options: [Desktop, Gaming laptop, Laptop with integrated graphics, Other]
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea only touches game settings files, launch options or Windows options (no injection or memory access)
+          required: true

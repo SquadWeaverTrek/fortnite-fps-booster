@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discord, setup help
+    url: https://github.com/DISCORD_INVITE
+    about: Quick help with settings, benchmarks and stutter.
+  - name: Ideas and questions
+    url: https://github.com/SquadWeaverTrek/fortnite-fps-booster/discussions
+    about: Suggest features or ask how something works.
+  - name: Security vulnerability
+    url: https://github.com/SquadWeaverTrek/fortnite-fps-booster/security/advisories/new
+    about: Please report security issues privately.

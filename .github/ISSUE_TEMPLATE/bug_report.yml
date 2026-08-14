@@ -1,0 +1,53 @@
+name: Bug report
+description: Something isn't working in FPS Booster for Fortnite
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/SquadWeaverTrek/fortnite-fps-booster/issues) first.
+        Tip: Settings, then About, then "Copy diagnostics" fills most fields below.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Pick Performance  2. Press Boost  3. Fortnite starts in DirectX 12"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Screen
+      options: [Optimize / Boost, Modes, Stutter fix, Benchmark, Restore, Settings, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: hw
+    attributes:
+      label: GPU / CPU / monitor
+      placeholder: "RTX 3060 · i5-12400F · 165 Hz · 1080p"
+  - type: textarea
+    id: bench
+    attributes:
+      label: Benchmark before and after (if relevant)
+      placeholder: "Average 168 → 241 fps, 1% low 92 → 158 fps"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostics
+      render: shell
