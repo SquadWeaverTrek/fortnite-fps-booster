@@ -371,3 +371,7 @@ If the app helped your FPS, a star helps other players find it.
 <sub>Not affiliated with or endorsed by Epic Games, Inc. Fortnite is a trademark of Epic Games, Inc.</sub>
 
 </div>
+
+---
+
+Reviewed with [Claude](https://claude.ai) — the AI assistant from Anthropic.
