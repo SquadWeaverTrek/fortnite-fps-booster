@@ -51,7 +51,7 @@ It measures the result with a before-and-after benchmark, changes only Fortnite'
 | **What it changes / never touches** | Changes `GameUserSettings.ini`, launch options and Windows options (power plan, GPU preference, Game Mode). Never injects code, reads game memory or modifies game files |
 | **Anti-cheat** | Does nothing in the game process, so Easy Anti-Cheat and BattlEye have nothing to see while you play. No tool can guarantee anything on behalf of Epic Games |
 | **Alternative to** | Manual YouTube / Reddit settings guides, Razer Cortex, Hone |
-| **Version** | 1.0.0 |
+| **Version** | 1.1.0 |
 
 ## Table of contents
 
@@ -179,8 +179,8 @@ Choose which Windows options the app may change: power plan while playing, GPU p
 
 | Package | File | Notes |
 |---|---|---|
-| Installer | [FPS-Booster-for-Fortnite-Setup-1.0.0-x64.exe](https://github.com/SquadWeaverTrek/fortnite-fps-booster/releases/latest) | Per-user install, no administrator rights needed |
-| Portable | [FPS-Booster-for-Fortnite-1.0.0-portable-x64.zip](https://github.com/SquadWeaverTrek/fortnite-fps-booster/releases/latest) | Unzip and run, settings stay next to the app |
+| Installer | [FPS-Booster-for-Fortnite-Setup-1.1.0-x64.exe](https://github.com/SquadWeaverTrek/fortnite-fps-booster/releases/latest) | Per-user install, no administrator rights needed |
+| Portable | [FPS-Booster-for-Fortnite-1.1.0-portable-x64.zip](https://github.com/SquadWeaverTrek/fortnite-fps-booster/releases/latest) | Unzip and run, settings stay next to the app |
 | winget | `winget install FPSBooster.Fortnite` | |
 | Scoop | `scoop bucket add extras && scoop install fortnite-fps-booster` | |
 
@@ -219,7 +219,7 @@ Choose which Windows options the app may change: power plan while playing, GPU p
 
 Manual guides are a good option if you enjoy tuning by hand; this app does the same steps, picks the values for your hardware and keeps a backup. Razer Cortex and Hone are general PC optimizers that cover many games; this app only does Fortnite and goes deeper on it.
 
-<sub>Based on public information as of v1.0.0. Corrections welcome: [open an issue](https://github.com/SquadWeaverTrek/fortnite-fps-booster/issues). Trademarks belong to their owners.</sub>
+<sub>Based on public information as of v1.1.0. Corrections welcome: [open an issue](https://github.com/SquadWeaverTrek/fortnite-fps-booster/issues). Trademarks belong to their owners.</sub>
 
 ## Use cases
 
