@@ -10,6 +10,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - More languages
 - Export benchmark results as an image
 
+## 1.2.0 — 06 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Booster detects the new season graphics preset automatically
+- Restore works after a GPU driver swap
+
 ## 1.1.0 — 05 December 2026
 
 A maintenance release.
