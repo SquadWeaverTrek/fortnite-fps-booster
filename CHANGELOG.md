@@ -10,6 +10,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - More languages
 - Export benchmark results as an image
 
+## 1.2.7 — 07 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Shader pre-compilation covers the current event cache
+- Restore works after a display driver rollback
+
 ## 1.2.0 — 06 December 2026
 
 A maintenance release.
