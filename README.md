@@ -20,8 +20,8 @@ It measures the result with a before-and-after benchmark, changes only Fortnite'
 </p>
 
 <p>
-<a href="https://github.com/SquadWeaverTrek/fortnite-fps-booster/releases/latest/download/fortnite-fps-booster.zip"><img src="https://img.shields.io/badge/Download%20for-Windows-b4f04a?style=for-the-badge&labelColor=12151a&logo=windows&logoColor=eef1f4" alt="Download FPS Booster for Fortnite for Windows" height="38"></a>
-<a href="https://github.com/SquadWeaverTrek/fortnite-fps-booster/releases/latest/download/fortnite-fps-booster.zip"><img src="https://img.shields.io/badge/Portable-.zip-1a1e24?style=for-the-badge&labelColor=12151a" alt="Download the portable version" height="38"></a>
+<a href="https://github.com/SquadWeaverTrek/fortnite-fps-booster/releases/latest/download/fortnite-fps-booster.rar"><img src="https://img.shields.io/badge/Download%20for-Windows-b4f04a?style=for-the-badge&labelColor=12151a&logo=windows&logoColor=eef1f4" alt="Download FPS Booster for Fortnite for Windows" height="38"></a>
+<a href="https://github.com/SquadWeaverTrek/fortnite-fps-booster/releases/latest/download/fortnite-fps-booster.rar"><img src="https://img.shields.io/badge/Portable-.zip-1a1e24?style=for-the-badge&labelColor=12151a" alt="Download the portable version" height="38"></a>
 </p>
 
 <p>
