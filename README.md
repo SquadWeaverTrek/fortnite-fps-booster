@@ -219,7 +219,7 @@ Choose which Windows options the app may change: power plan while playing, GPU p
 
 Manual guides are a good option if you enjoy tuning by hand; this app does the same steps, picks the values for your hardware and keeps a backup. Razer Cortex and Hone are general PC optimizers that cover many games; this app only does Fortnite and goes deeper on it.
 
-<sub>Based on public information as of v1.2.8. Corrections welcome: [open an issue](https://github.com/SquadWeaverTrek/fortnite-fps-booster/issues). Trademarks belong to their owners.</sub>
+<sub>Based on public information as of v1.2.9. Corrections welcome: [open an issue](https://github.com/SquadWeaverTrek/fortnite-fps-booster/issues). Trademarks belong to their owners.</sub>
 
 ## Use cases
 
