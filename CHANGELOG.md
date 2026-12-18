@@ -10,6 +10,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - More languages
 - Export benchmark results as an image
 
+## 1.3.1 — 18 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Shader pre-compilation covers the current season
+- Restore works after a driver update
+
 ## 1.3.0 — 13 December 2026
 
 A maintenance release.
